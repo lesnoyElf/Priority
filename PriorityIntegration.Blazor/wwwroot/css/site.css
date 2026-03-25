@@ -1,0 +1,50 @@
+html, body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.page {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 220px;
+    background: #1f2937;
+    color: white;
+}
+
+.top-row {
+    display: flex;
+    align-items: center;
+    height: 3.5rem;
+    border-bottom: 1px solid #ddd;
+}
+
+.content {
+    padding-top: 1rem;
+}
+
+.navbar-brand {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.nav-link {
+    color: white;
+    text-decoration: none;
+    display: block;
+    padding: 0.75rem 0;
+}
+
+.toolbar {
+    margin-bottom: 1rem;
+}
+
+main {
+    flex: 1;
+}
+
+.table {
+    width: 100%;
+}

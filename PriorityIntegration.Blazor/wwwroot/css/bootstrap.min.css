@@ -1,0 +1,19 @@
+/* Minimal placeholder. Replace with full Bootstrap if needed. */
+.table { border-collapse: collapse; }
+.table th, .table td { padding: 0.5rem; border: 1px solid #ddd; }
+.table-striped tbody tr:nth-child(odd) { background: #f8f9fa; }
+.table-bordered { border: 1px solid #ddd; }
+.table-sm th, .table-sm td { padding: 0.35rem; }
+.btn { display: inline-block; padding: 0.4rem 0.75rem; border: 1px solid #999; background: #eee; cursor: pointer; text-decoration: none; }
+.btn-primary { background: #0d6efd; color: white; border-color: #0d6efd; }
+.btn-secondary { background: #6c757d; color: white; border-color: #6c757d; }
+.btn-sm { padding: 0.25rem 0.5rem; font-size: 0.875rem; }
+.alert { padding: 0.75rem; border: 1px solid transparent; margin-bottom: 1rem; }
+.alert-danger { color: #842029; background: #f8d7da; border-color: #f5c2c7; }
+.px-3 { padding-left: 1rem; padding-right: 1rem; }
+.px-4 { padding-left: 1.5rem; padding-right: 1.5rem; }
+.container-fluid { width: 100%; padding-left: 1rem; padding-right: 1rem; }
+.nav { display: flex; }
+.flex-column { flex-direction: column; }
+.navbar { padding: 0.5rem 0; }
+.navbar-dark { background: #1f2937; }
